@@ -1,0 +1,19 @@
+Card Serial: T-02
+
+Card Title: Login with Email and Password
+
+User Story:
+
+As a registered user,
+I want to log in with my valid email and password,
+So that I can securely access my account.
+
+Acceptance Criteria:
+
+1. The user can enter their registered email address.
+2. The user can enter their password.
+3. Both email and password fields are required.
+4. The system validates the login credentials.
+5. The user can successfully log in with valid credentials.
+6. The system displays an error message for invalid credentials.
+7. The user is redirected to their account after successful login.
