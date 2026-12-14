@@ -1,0 +1,19 @@
+Card Serial: T-01
+
+Card Title: Register an Account
+
+User Story:
+
+As a new user,
+I want to register an account using my name, email and password,
+So that I can create my personal account and access the system.
+
+Acceptance Criteria:
+
+1. User can enter their full name.
+2. User can enter a valid email address.
+3. User can create a password.
+4. All required fields must be completed.
+5. System validates the registration information.
+6. System successfully creates the user account.
+7. System displays a registration success message.
