@@ -15,3 +15,10 @@
 - Create password.
 - Validate registration information.
 - Create a new user account.
+## T-02 - Login with Email and Password
+
+- Enter registered email.
+- Enter password.
+- Validate login credentials.
+- Display error for invalid credentials.
+- Allow successful account login.
